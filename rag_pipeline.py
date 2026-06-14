@@ -118,11 +118,22 @@ def screen(job_description: str):
 
 
 if __name__ == "__main__":
-    jd = (
-        "iOS Developer with strong Swift and Objective-C experience, Core "
-        "Animation, and a track record of shipping native iOS apps."
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="Screen resumes against a job description (baseline RAG)."
     )
-    answer, candidates, _ = screen(jd)
+    parser.add_argument(
+        "job_description", nargs="?",
+        default=("iOS Developer with strong Swift and Objective-C experience, Core "
+                 "Animation, and a track record of shipping native iOS apps."),
+        help="Job description to screen against (wrap in quotes). "
+             "Uses a sample iOS role if omitted.",
+    )
+    args = parser.parse_args()
+
+    answer, candidates, _ = screen(args.job_description)
+    print("Job description:\n  ", args.job_description, "\n")
     print("Retrieved resume IDs:", [c["resume_id"] for c in candidates])
     print("\n=== Claude's screening ===\n")
     print(answer)

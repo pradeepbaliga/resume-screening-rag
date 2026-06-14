@@ -113,10 +113,23 @@ def screen_fusion(jd: str):
 
 
 if __name__ == "__main__":
-    jd = ("iOS Developer with strong Swift and Objective-C experience, Core "
-          "Animation, and a track record of shipping native iOS apps.")
-    answer, subqueries, candidates = screen_fusion(jd)
-    print("Sub-queries the LLM generated:")
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="Screen resumes against a job description using RAG Fusion."
+    )
+    parser.add_argument(
+        "job_description", nargs="?",
+        default=("iOS Developer with strong Swift and Objective-C experience, "
+                 "Core Animation, and a track record of shipping native iOS apps."),
+        help="Job description to screen against (wrap in quotes). "
+             "Uses a sample iOS role if omitted.",
+    )
+    args = parser.parse_args()
+
+    answer, subqueries, candidates = screen_fusion(args.job_description)
+    print("Job description:\n  ", args.job_description, "\n")
+    print("Sub-queries Claude generated:")
     for q in subqueries:
         print("  -", q)
     print("\nFused top candidates:", [c["resume_id"] for c in candidates])
