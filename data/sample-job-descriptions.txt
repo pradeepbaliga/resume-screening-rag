@@ -1,0 +1,35 @@
+These are sample job descriptions to use as test queries while building the
+retrieval pipeline. Each is separated by a line of dashes. Later you can swap in
+the full Kaggle dataset (see README), but these are enough to start Steps 4-5.
+
+------------------------------------------------------------
+[JD-1] iOS Developer
+We are hiring an iOS Developer with strong command of Swift and Objective-C.
+The ideal candidate has experience building and shipping native iOS apps,
+familiarity with Core Animation and Interface Builder, and a solid grasp of
+object-oriented design. Experience with REST APIs and version control (Git)
+is expected. 3+ years of professional iOS development preferred.
+
+------------------------------------------------------------
+[JD-2] Flutter / Cross-Platform Mobile Developer
+Looking for a mobile developer experienced with Flutter and cross-platform
+frameworks. Responsibilities include building responsive, user-friendly UIs
+from design specs and integrating Firebase for auth and data. Knowledge of
+Android Studio and mobile app deployment is a plus. Open to strong recent
+graduates with demonstrable Flutter project experience.
+
+------------------------------------------------------------
+[JD-3] Database Administrator (Enterprise Systems)
+Seeking a Database Administrator with 5+ years administering enterprise-level
+systems. Must be proficient in installation, troubleshooting, performance
+tuning, and system integration. Experience with access-control systems and
+large-scale data environments is highly desirable. Strong problem-solving and
+on-call incident-resolution skills required.
+
+------------------------------------------------------------
+[JD-4] Senior Python Backend Engineer (Fintech)
+We need a senior backend engineer with 5+ years of Python experience, ideally
+in fintech or trading systems. The role involves designing REST APIs (FastAPI
+preferred), working with cloud deployment, and integrating real-time data
+feeds. Experience leading a small team and mentoring junior engineers is a
+strong plus. Familiarity with webhooks, message queues, and CI/CD expected.

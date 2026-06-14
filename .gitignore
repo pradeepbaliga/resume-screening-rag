@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.DS_Store
+
+# generated build artifacts (regenerate with the pipeline)
+data/chunks.csv
+data/chunks_indexed.csv
+data/resume_chunks.index
